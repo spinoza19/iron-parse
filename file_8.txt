@@ -1,4 +1,0 @@
-# iron-parse
-Commit 9
-Date: 2024-11-03T16:16:22Z
-Optimize performance
